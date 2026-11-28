@@ -1,0 +1,9 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4.169.0/config-schema.json",
+  "name": "nerissas-reef",
+  "compatibility_date": "2026-11-01",
+  // Static assets only, no worker code. .assetsignore keeps repo files off the site.
+  "assets": { "directory": "." },
+  "routes": [{ "pattern": "reef.mmcclary.dev", "custom_domain": true }],
+  "workers_dev": false
+}
